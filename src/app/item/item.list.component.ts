@@ -7,7 +7,6 @@ import { BottomSheetItemComponent } from "./bottomScheetItem/bottomSheetItem.com
 import { ReservaService } from "../reserva/reserva.service";
 import Swal from "sweetalert2";
 import { Reserva } from "../reserva/reserva";
-import { environment } from "src/environments/environment";
 
 @Component({
   selector: "app-list-item",
@@ -19,7 +18,6 @@ export class ItemListComponent extends CrudListComponent<Item, number> {
   reservasItem: Reserva[];
   dialogReservaitem = false;
   displayedColumnsReserva = ["dataRetirada", "qtde"];
-  minioUrl: String;
 
   constructor(
     protected itemService: ItemService,
@@ -33,7 +31,6 @@ export class ItemListComponent extends CrudListComponent<Item, number> {
       ["id", "imagem", "nome", "localizacao", "saldo", "actions"],
       "item/form"
     );
-    this.minioUrl = environment.minio_url;
     this.bottomSheetEnabled = false;
   }
 

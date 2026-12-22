@@ -12,7 +12,6 @@ import { pt } from "../framework/constantes/calendarPt";
 import { DatePipe } from "@angular/common";
 import { Usuario } from "../usuario/usuario";
 import { ItemImage } from "../item/itemImage";
-import { environment } from "src/environments/environment";
 import Swal from "sweetalert2";
 
 @Component({
@@ -32,7 +31,6 @@ export class ReservaFormComponent extends CrudFormComponent<Reserva, number> {
   localePt: any;
   images: ItemImage[];
   dialogImagens = false;
-  minioUrl: String;
   responsiveOptions;
 
   constructor(
@@ -42,7 +40,6 @@ export class ReservaFormComponent extends CrudFormComponent<Reserva, number> {
     private usuarioService: UsuarioService
   ) {
     super(reservaService, injector, "/reserva");
-    this.minioUrl = environment.minio_url;
     this.reservaItem = new ReservaItem();
     this.localePt = pt;
     this.responsiveOptions = [

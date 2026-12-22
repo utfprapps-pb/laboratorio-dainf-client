@@ -33,11 +33,7 @@
                   <img
                     style="width: 200px"
                     class="block xl:block mx-auto border-round w-full"
-                    [src]="
-                      item.imageItem.length > 0
-                        ? minioUrl + item.imageItem[0].nameImage
-                        : ''
-                    "
+                    [src]="(item.imageItem.length > 0 ? item.imageItem[0].nameImage : null) | itemImage | async"
                     [alt]="item.nome"
                   />
                 </div>
@@ -97,11 +93,7 @@
                   <div class="relative mx-auto">
                     <img
                       class="border-round w-full"
-                      [src]="
-                        item.imageItem.length > 0
-                          ? minioUrl + item.imageItem[0].nameImage
-                          : ''
-                      "
+                      [src]="(item.imageItem.length > 0 ? item.imageItem[0].nameImage : null) | itemImage | async"
                       [alt]="item.nome"
                       style="max-width: 300px"
                     />

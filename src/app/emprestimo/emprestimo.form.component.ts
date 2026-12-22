@@ -14,7 +14,6 @@ import {DateUtil} from '../framework/util/dateUtil';
 import {pt} from '../framework/constantes/calendarPt';
 import Swal from "sweetalert2";
 import { DatePipe } from '@angular/common';
-import { environment } from 'src/environments/environment';
 
 @Component({
   selector: 'app-form-emprestimo',
@@ -41,7 +40,6 @@ export class EmprestimoFormComponent extends CrudFormComponent<Emprestimo, numbe
   documentoUsuario: string;
   disableForm = false;
   localePt: any;
-  minioUrl: String;
 
   constructor(protected emprestimoService: EmprestimoService,
               protected injector: Injector,
@@ -54,7 +52,6 @@ export class EmprestimoFormComponent extends CrudFormComponent<Emprestimo, numbe
       {label: 'Não', value: false}
     ];
     this.localePt = pt;
-    this.minioUrl = environment.minio_url;
   }
 
   initializeValues(): void {

@@ -291,7 +291,7 @@
         <div class="p-grid p-nogutter">
           <div class="p-col-12">
             <img
-              src="{{ minioUrl + image.nameImage }}"
+              [src]="image.nameImage | itemImage | async"
               class="mw-100"
               style="width: 300px"
             />

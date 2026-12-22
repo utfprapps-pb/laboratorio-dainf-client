@@ -1,3 +1,4 @@
+import { ItemImagePipe } from "./item-image/item-image.pipe";
 import { NgModule } from "@angular/core";
 import { CommonModule } from "@angular/common";
 import { FormsModule } from "@angular/forms";
@@ -38,6 +39,7 @@ import { TagModule } from 'primeng/tag';
 
 @NgModule({
   imports: [
+    ItemImagePipe,
     CommonModule,
     FormsModule,
     MatFormFieldModule,

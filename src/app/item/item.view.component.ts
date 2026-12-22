@@ -7,7 +7,6 @@ import {BottomSheetItemComponent} from './bottomScheetItem/bottomSheetItem.compo
 import {ReservaService} from '../reserva/reserva.service';
 import Swal from "sweetalert2";
 import {Reserva} from '../reserva/reserva';
-import { environment } from 'src/environments/environment';
 import { LoginService } from '../login/login.service';
 
 @Component({
@@ -21,13 +20,11 @@ export class ItemViewComponent implements OnInit {
   dialogReservaitem = false;
   displayedColumnsReserva = ['dataRetirada', 'qtde'];
   layout: string = 'grid';
-  minioUrl: String;
   itens: Item[];
 
   constructor(protected itemService: ItemService,
               protected injector: Injector,
               private loginService: LoginService,) {
-    this.minioUrl = environment.minio_url;
   }
 
   ngOnInit() {

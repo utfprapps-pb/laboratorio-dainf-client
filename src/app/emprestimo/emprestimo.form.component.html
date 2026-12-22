@@ -186,11 +186,11 @@
             >
               <ng-template let-item pTemplate="item">
                 <img
-                  src="{{
-                    item.imageItem.length > 0
-                      ? minioUrl + item.imageItem[0].nameImage
-                      : ''
-                  }}"
+                  [src]="
+                    (item.imageItem.length > 0 ? item.imageItem[0].nameImage : null)
+                      | itemImage
+                      | async
+                  "
                   [class]="'mr-2 flag'"
                   style="width: 70px"
                 />
