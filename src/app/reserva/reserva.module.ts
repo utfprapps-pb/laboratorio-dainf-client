@@ -1,3 +1,4 @@
+import { ItemImagePipe } from "../item/item-image/item-image.pipe";
 import {NgModule} from '@angular/core';
 import {CommonModule} from '@angular/common';
 import {ReservaFormComponent} from './reserva.form.component';
@@ -27,6 +28,7 @@ import { CardModule } from 'primeng/card';
 
 @NgModule({
   imports: [
+    ItemImagePipe,
     CommonModule,
     FormsModule,
     MatCardModule,
